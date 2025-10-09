@@ -2,7 +2,7 @@
 
 [![npm version](https://badge.fury.io/js/@eldoraui%2Fmcp.svg?icon=si%3Anpm)](https://badge.fury.io/js/@eldoraui%2Fmcp)
 
-Official ModelContextProtocol (MCP) server for [Magic UI](https://eldoraui.site/).
+Official ModelContextProtocol (MCP) server for [Eldora UI](https://eldoraui.site/).
 
 <div align="center">
   <img src="https://github.com/eldorauiofficial/mcp/blob/main/public/mcp.png" alt="MCP" />
