@@ -8,6 +8,10 @@ Official ModelContextProtocol (MCP) server for [Eldora UI](https://eldoraui.site
   <img src="https://github.com/eldorauiofficial/mcp/blob/main/public/mcp.png" alt="MCP" />
 </div>
 
+<a href="https://glama.ai/mcp/servers/@eldorauiofficial/mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@eldorauiofficial/mcp/badge" alt="Eldora UI Server MCP server" />
+</a>
+
 ## Install MCP configuration
 
 ```bash
